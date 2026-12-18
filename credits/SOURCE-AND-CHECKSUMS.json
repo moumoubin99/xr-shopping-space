@@ -1,0 +1,939 @@
+{
+  "upstream": "https://github.com/kblood/CharacterCreator",
+  "commit": "852e48f316b90a0937234886630e4fb4cdfd1f78",
+  "role": "Prebuilt assets and upstream notices only",
+  "asset_license": "CC0-1.0 for the original output/ files per LICENSE-NOTES.md",
+  "code_license": "Upstream code is GPL-3.0-or-later; implementation code is not copied here.",
+  "files": {
+    "LICENSE": {
+      "size": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "git_blob": "94a9ed024d3859793618152ea559a168bbcbb5e2"
+    },
+    "LICENSE-NOTES.md": {
+      "size": 18771,
+      "sha256": "18af8d071bcb1cab2260263991ad49c314dc616facf7f33b0ab19bee78d4ec13",
+      "git_blob": "4dad3599865b2faf00a22ff152e05395df76a7da"
+    },
+    "README.md": {
+      "size": 15710,
+      "sha256": "0198658111555273e25a37fe58cc9373e962902f0af1b5f6f82f62abe8fe0e3d",
+      "git_blob": "2700f9a8f02661e369550c3aa0c2180ac7c15650"
+    },
+    "output/animations/fall.json": {
+      "size": 51079,
+      "sha256": "7f066acbae434f3b06901bfce87554ea5c35b711b027f28ee7306ade3a68c2d1",
+      "git_blob": "f5456c3be94e49a19df4c16468032b171cc33c21"
+    },
+    "output/animations/idle.json": {
+      "size": 357363,
+      "sha256": "ea4936dd38e97da15ceafd66e4c35390c12b28d76d4fd6d2a52416f466a006ac",
+      "git_blob": "a79f4b17bd6f9b90e426ad030c3e8885509f05e9"
+    },
+    "output/animations/idle_breathe.json": {
+      "size": 369495,
+      "sha256": "39b97c06f70ed01ffe20d219d55f4cf200fe7160ef2f2da81de1e9dcafd1a027",
+      "git_blob": "1340ad6cb5a30ac2e8bc2811f8b85a7a91e7a5ec"
+    },
+    "output/animations/idle_fidget.json": {
+      "size": 386397,
+      "sha256": "6fac73c452df585dae0d97a879aba90e6e108814264e3675d301fd8cee15d809",
+      "git_blob": "b8031e12117275a217087142e61d25ec51524ed8"
+    },
+    "output/animations/idle_look.json": {
+      "size": 426259,
+      "sha256": "6445441403e3740bc158cf453ed4cf7ab85e2f274a9369f5e644ce9d33f5bf4e",
+      "git_blob": "927f3658290994506c3a514a99ac496e625705de"
+    },
+    "output/animations/index.json": {
+      "size": 1952,
+      "sha256": "7016f5cfacf57131947d57ae2ed8b5812e8266708d4d622b01e4fdef3d934a36",
+      "git_blob": "8b7437f35f365a0effc21f7d44f80315d1542b4b"
+    },
+    "output/animations/jump.json": {
+      "size": 84142,
+      "sha256": "ca27f9d6b4925e89a2e247407ffb7210bcb2f694ccf719ae3eeb1918c4f93173",
+      "git_blob": "6854639676165be5bd2faad6867e01a3fcf63782"
+    },
+    "output/animations/land.json": {
+      "size": 44979,
+      "sha256": "120205c932a0ae9c7a6a61047ca5591b632512fe1b43f42a0087b7b182805b09",
+      "git_blob": "6a9d07686c0160f8dfa70abc9a59307f1b5dd3ad"
+    },
+    "output/animations/run.json": {
+      "size": 36680,
+      "sha256": "6ea8ba77d6c0605186ec10f45278e6291320152b9161a7ddccdfc533b67c5920",
+      "git_blob": "a5bd39feea6be2d368e89aaed00559dc7440358d"
+    },
+    "output/animations/strafe_left.json": {
+      "size": 42661,
+      "sha256": "ce2d1520feea7ea95473096dc461623f2e81a06321a0e128ff3296ae1e83e688",
+      "git_blob": "328e1dab49bd4bdab2a7d600bd6ae899fcd6116b"
+    },
+    "output/animations/strafe_right.json": {
+      "size": 42462,
+      "sha256": "994bec85c11fffef84bad2081e496743d18be51b78045eaa89cad330a3842a7e",
+      "git_blob": "241b6da51bde0b27076e5ad1ed3c4adf68433ac5"
+    },
+    "output/animations/walk.json": {
+      "size": 50063,
+      "sha256": "85f1b23bfdd52024808e4f111d8868c3df68c9d92688a26941ca164b38f9a383",
+      "git_blob": "8eb7260afd9389031e7bd965738891a37ff6bf16"
+    },
+    "output/animations/walk_back.json": {
+      "size": 52000,
+      "sha256": "c5966c5d5120a64f575041bd31deddfb1d1f6dacb8639f2c44fb256ca6cea605",
+      "git_blob": "4cf202e2b9f5b128b627c77e91fb7358cf345baf"
+    },
+    "output/asset_licenses.json": {
+      "size": 7730,
+      "sha256": "b18bbc7f45fe7c28bcf3b119f44f7b8425d3b4c871f99c694b181b5603f4758e",
+      "git_blob": "298c63ecb119536207e122c77b37737e2427e08c"
+    },
+    "output/base_body.glb": {
+      "size": 7234380,
+      "sha256": "b5b450af89f6fbf8debf387eda8da40cd0a8c3253a2d59871c730ce7e7f46469",
+      "git_blob": "a5632913dddae4f7f50188e9f8eb273b78d7d1b0"
+    },
+    "output/base_body.joints.json": {
+      "size": 45258,
+      "sha256": "47c40fcaeb9f089f0f32ba781e2a0ac7d7a925a47b6db3c46102f0091a53a839",
+      "git_blob": "85c678206c9978215d3009a6ac476d93f57652b0"
+    },
+    "output/base_body_anim.glb": {
+      "size": 8212156,
+      "sha256": "0eb271d4adea12b7f6bb1d4d8f7398db702f9449479be559ab9f019b5ab30b0f",
+      "git_blob": "bdbdab04eb85903e46c56ff56c7a1ea0cbe9c78b"
+    },
+    "output/body_colliders.json": {
+      "size": 35552,
+      "sha256": "e5b6f304ff08bc94d6e3dfef45cac14c4488f995588d467eea379891ed0e05c4",
+      "git_blob": "a01fced43a9473a023a0d87e7ec77d1c21b546d1"
+    },
+    "output/clothing.json": {
+      "size": 13514,
+      "sha256": "768877fa15b04fa8598c4617e7f12bd825d08895a86bbb8aeaeaa5372e74be34",
+      "git_blob": "f6a1dbfd3069d1faa5bd4124e85ad47c2b62f143"
+    },
+    "output/clothing_boots.glb": {
+      "size": 696608,
+      "sha256": "ca9bd57f279006c5114cc47fbbc8143d0e53ac5ddb9b40c78099a53a0c904895",
+      "git_blob": "7fea477d6496c9ccbfc4694a06ecebe9ed80abec"
+    },
+    "output/clothing_bra.glb": {
+      "size": 294820,
+      "sha256": "5f664e238312be3c4507f77f7e012b30731dbe0618c8e2941c350f516090fd5b",
+      "git_blob": "af6eb28462be08050814a51cf402290a3bc918e5"
+    },
+    "output/clothing_briefs.glb": {
+      "size": 227604,
+      "sha256": "e5cf944ff423acfdd11f1294c4dc4a87d875e2d6acb0b00747bd7cc37d2cfa21",
+      "git_blob": "31b26864960c1d74970529864bb7ae737df0745b"
+    },
+    "output/clothing_dress.glb": {
+      "size": 737664,
+      "sha256": "038fc440ae3932ba0e26a74c3cdcc53d381978832f5ea0fb58ef45e8b5055e06",
+      "git_blob": "680e509b9ef41a4c7f24adc05991ec4be0939b8d"
+    },
+    "output/clothing_hoodie.glb": {
+      "size": 684848,
+      "sha256": "264ad136179ac35326a273116652cf44badc189f6c78f09d188ecda19b3fd969",
+      "git_blob": "85999d3584078c11e9e4637ea53d88b150a775c3"
+    },
+    "output/clothing_jacket.glb": {
+      "size": 857976,
+      "sha256": "22c489abb90fa3af3381948a91016ae2fa5dc5ab1c1152721527ac74c70e9dbd",
+      "git_blob": "6f1d075b1c041a67e15af98395769e0c5fa915b9"
+    },
+    "output/clothing_jeans.glb": {
+      "size": 428704,
+      "sha256": "dac0e90aba219415e895eed0e471c0a9aab6b53f8870be1f8dfd41cd89c25d11",
+      "git_blob": "10b38785efef7196bc9903c9d8cdf236d28dc584"
+    },
+    "output/clothing_panties.glb": {
+      "size": 184344,
+      "sha256": "b860bd0c67694511156a9d3fc8641fb637da5d2327d5a706de0ab6151dddd3eb",
+      "git_blob": "c91323a436eb3cf9d570a700f4b3367f38df2b60"
+    },
+    "output/clothing_shirt.glb": {
+      "size": 605956,
+      "sha256": "c3467876f712e63a901fa664b1d54eb0127c56d20888dbbb0a606973fd26e9cc",
+      "git_blob": "c46eb5a6afadedba00eae10a77aebcd6ad326233"
+    },
+    "output/clothing_shoes.glb": {
+      "size": 847684,
+      "sha256": "ea483876a6de5d51bf9fef16e1fd1e8957573398eab3321870d93af8c7dbc9a2",
+      "git_blob": "aab06a01a235242c7e8aac4fda83278c6e0b42f4"
+    },
+    "output/clothing_shorts.glb": {
+      "size": 242008,
+      "sha256": "505d9a6ae140c16a8694d628e65ed7a681dc7410b08631212d6121d4b88d2dfe",
+      "git_blob": "28ad2e22376347539ebd63a6620f095241385799"
+    },
+    "output/clothing_skirt.glb": {
+      "size": 196756,
+      "sha256": "b0c9e31793fc2f0dedd9b1bfb60489711d7bf0c8c72405e949911afd836de6a2",
+      "git_blob": "66dfcda7c74f9e9e5ea910376815a92ce73981e7"
+    },
+    "output/clothing_trenchcoat.glb": {
+      "size": 1006564,
+      "sha256": "7ba089a6bd00af369ad9746120a82ac48d949e898493ee3b345d169f7ce6170c",
+      "git_blob": "884ff52473361f26098bfa2fe135ff17648d9120"
+    },
+    "output/clothing_tshirt.glb": {
+      "size": 388104,
+      "sha256": "f77eaea89354ad57bcce48a877bec314e82d71de84700810e7c8290b20886063",
+      "git_blob": "ce7966dfd52c4bc6158e1e3b21969e6a63b066da"
+    },
+    "output/hair.json": {
+      "size": 2008,
+      "sha256": "8f54ea98cd039ce61ed15658d8a6c738253a454e23d2f3f9b7706f63bfbdc372",
+      "git_blob": "5b9bcb26cc3c3646fc550bcd82c92e6bc1372777"
+    },
+    "output/hair_afro01.glb": {
+      "size": 2060324,
+      "sha256": "872c2b313ccd38476b6be81eaed7f48061f8bf4fd2b37e16046d68c1c2309caf",
+      "git_blob": "e8625c164cfd79a05d0dcdb7a5dcb1e6c57027f9"
+    },
+    "output/hair_bob01.glb": {
+      "size": 1971860,
+      "sha256": "e9c2561770cf806c17fc38d484c3d74238372a5f121d67f9c263bd0d211ba93c",
+      "git_blob": "8982bedabde11928b18bcedc9084fc77db9ee455"
+    },
+    "output/hair_bob02.glb": {
+      "size": 1003028,
+      "sha256": "6fda507823964a160c7552a9a8c283d6770a2944f1e24795026e42ba989aec7d",
+      "git_blob": "5ea4a7c8cf49670ff3ec9214b8240fdf72aa144a"
+    },
+    "output/hair_braid01.glb": {
+      "size": 1842008,
+      "sha256": "ff1bb5c33a0ae9f172a2fa44b9dab8ea4c48760ad41d744ad09732814bf370eb",
+      "git_blob": "e793d1dc8317e161434e140ef51f68ea1a42f175"
+    },
+    "output/hair_long01.glb": {
+      "size": 1545168,
+      "sha256": "d340fff458f920dd16dcc80493a1a33207b00c6bbfb08c4c53aba54704a78818",
+      "git_blob": "3a898bb098bd81ff45b24422890a47320a5d922d"
+    },
+    "output/hair_ponytail01.glb": {
+      "size": 1825960,
+      "sha256": "944efb6fb4bc223017697d4838ba27ec95c58866f2c98eac661e32f50467ebed",
+      "git_blob": "eb86d1319e83feec5c314b4639a8b35fd31d866a"
+    },
+    "output/hair_short02.glb": {
+      "size": 1103288,
+      "sha256": "eb341c197acf3948dac1f41f7722e9dad31018149541504a13ebcc8b6aa9d5aa",
+      "git_blob": "55243e1eb018ca44bd890f9acacb8c874eeb96f8"
+    },
+    "output/hair_short04.glb": {
+      "size": 1132824,
+      "sha256": "ee2b27b2a004297ed5150edb7f6dc321e22cb87a30b5b7dcea582e1cf4789598",
+      "git_blob": "2be20f473553de135a73c04bcfaaa4b66ccca674"
+    }
+  },
+  "validated_glbs": {
+    "base_body.glb": {
+      "meshes": [
+        "base",
+        "Eyebrows",
+        "Eyelashes",
+        "Eyes",
+        "Teeth",
+        "Tongue"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "skin_normal",
+          "size": [
+            1024,
+            1024
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "skin_albedo",
+          "size": [
+            2048,
+            2048
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "eyebrow",
+          "size": [
+            512,
+            512
+          ],
+          "format": "PNG"
+        },
+        {
+          "name": "eyelash",
+          "size": [
+            512,
+            512
+          ],
+          "format": "PNG"
+        },
+        {
+          "name": "eye",
+          "size": [
+            1024,
+            1024
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "teeth",
+          "size": [
+            512,
+            512
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "tongue",
+          "size": [
+            512,
+            512
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "ccRegions",
+          "size": [
+            256,
+            256
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "base_body_anim.glb": {
+      "meshes": [
+        "base",
+        "Eyebrows",
+        "Eyelashes",
+        "Eyes",
+        "Teeth",
+        "Tongue"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "skin_normal",
+          "size": [
+            1024,
+            1024
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "skin_albedo",
+          "size": [
+            2048,
+            2048
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "eyebrow",
+          "size": [
+            512,
+            512
+          ],
+          "format": "PNG"
+        },
+        {
+          "name": "eyelash",
+          "size": [
+            512,
+            512
+          ],
+          "format": "PNG"
+        },
+        {
+          "name": "eye",
+          "size": [
+            1024,
+            1024
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "teeth",
+          "size": [
+            512,
+            512
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "tongue",
+          "size": [
+            512,
+            512
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "ccRegions",
+          "size": [
+            256,
+            256
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "clips": [
+        "fall",
+        "idle",
+        "idle_breathe",
+        "idle_fidget",
+        "idle_look",
+        "jump",
+        "land",
+        "run",
+        "strafe_left",
+        "strafe_right",
+        "walk",
+        "walk_back"
+      ],
+      "first_mesh_morphs": 92
+    },
+    "clothing_boots.glb": {
+      "meshes": [
+        "Cloth_boots"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "cloth_boots_albedo",
+          "size": [
+            832,
+            1024
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "ccMask",
+          "size": [
+            208,
+            256
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "clothing_bra.glb": {
+      "meshes": [
+        "Cloth_bra"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "cloth_bra_albedo",
+          "size": [
+            740,
+            286
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "ccMask",
+          "size": [
+            740,
+            286
+          ],
+          "format": "PNG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "clothing_briefs.glb": {
+      "meshes": [
+        "Cloth_briefs"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "cloth_briefs_albedo",
+          "size": [
+            1024,
+            359
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "ccMask",
+          "size": [
+            1024,
+            359
+          ],
+          "format": "PNG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "clothing_dress.glb": {
+      "meshes": [
+        "Cloth_dress"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "cloth_dress_albedo",
+          "size": [
+            1024,
+            992
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "ccMask",
+          "size": [
+            1024,
+            992
+          ],
+          "format": "PNG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "clothing_hoodie.glb": {
+      "meshes": [
+        "Cloth_hoodie"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "cloth_hoodie_albedo",
+          "size": [
+            1024,
+            992
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "ccMask",
+          "size": [
+            1024,
+            992
+          ],
+          "format": "PNG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "clothing_jacket.glb": {
+      "meshes": [
+        "Cloth_jacket"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "cloth_jacket_normal",
+          "size": [
+            512,
+            496
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "cloth_jacket_albedo",
+          "size": [
+            1024,
+            992
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "ccMask",
+          "size": [
+            256,
+            248
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "clothing_jeans.glb": {
+      "meshes": [
+        "Cloth_jeans"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "cloth_jeans_normal",
+          "size": [
+            416,
+            304
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "cloth_jeans_albedo",
+          "size": [
+            832,
+            608
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "clothing_panties.glb": {
+      "meshes": [
+        "Cloth_panties"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "cloth_panties_albedo",
+          "size": [
+            1024,
+            332
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "ccMask",
+          "size": [
+            1024,
+            332
+          ],
+          "format": "PNG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "clothing_shirt.glb": {
+      "meshes": [
+        "Cloth_shirt"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "cloth_shirt_albedo",
+          "size": [
+            1024,
+            832
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "ccMask",
+          "size": [
+            1024,
+            832
+          ],
+          "format": "PNG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "clothing_shoes.glb": {
+      "meshes": [
+        "Cloth_shoes"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "cloth_shoes_normal",
+          "size": [
+            512,
+            512
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "cloth_shoes_albedo",
+          "size": [
+            1024,
+            1024
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "ccMask",
+          "size": [
+            256,
+            256
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "clothing_shorts.glb": {
+      "meshes": [
+        "Cloth_shorts"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "cloth_shorts_albedo",
+          "size": [
+            1024,
+            354
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "clothing_skirt.glb": {
+      "meshes": [
+        "Cloth_skirt"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "cloth_skirt_normal",
+          "size": [
+            416,
+            208
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "cloth_skirt_albedo",
+          "size": [
+            832,
+            416
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "clothing_trenchcoat.glb": {
+      "meshes": [
+        "Cloth_trenchcoat"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "cloth_trenchcoat_normal",
+          "size": [
+            512,
+            400
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "cloth_trenchcoat_albedo",
+          "size": [
+            1024,
+            800
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "ccMask",
+          "size": [
+            256,
+            200
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "clothing_tshirt.glb": {
+      "meshes": [
+        "Cloth_tshirt"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "cloth_tshirt_normal",
+          "size": [
+            496,
+            208
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "cloth_tshirt_albedo",
+          "size": [
+            992,
+            416
+          ],
+          "format": "JPEG"
+        },
+        {
+          "name": "ccMask",
+          "size": [
+            330,
+            138
+          ],
+          "format": "JPEG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "hair_afro01.glb": {
+      "meshes": [
+        "Hair_afro01"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "hair_afro01",
+          "size": [
+            1024,
+            1024
+          ],
+          "format": "PNG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "hair_bob01.glb": {
+      "meshes": [
+        "Hair_bob01"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "hair_bob01",
+          "size": [
+            1024,
+            1024
+          ],
+          "format": "PNG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "hair_bob02.glb": {
+      "meshes": [
+        "Hair_bob02"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "hair_bob02",
+          "size": [
+            1024,
+            1024
+          ],
+          "format": "PNG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "hair_braid01.glb": {
+      "meshes": [
+        "Hair_braid01"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "hair_braid01",
+          "size": [
+            1024,
+            1024
+          ],
+          "format": "PNG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "hair_long01.glb": {
+      "meshes": [
+        "Hair_long01"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "hair_long01",
+          "size": [
+            1024,
+            1024
+          ],
+          "format": "PNG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "hair_ponytail01.glb": {
+      "meshes": [
+        "Hair_ponytail01"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "hair_ponytail01",
+          "size": [
+            1024,
+            1024
+          ],
+          "format": "PNG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "hair_short02.glb": {
+      "meshes": [
+        "Hair_short02"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "hair_short02",
+          "size": [
+            1024,
+            1024
+          ],
+          "format": "PNG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    },
+    "hair_short04.glb": {
+      "meshes": [
+        "Hair_short04"
+      ],
+      "joints": 53,
+      "textures": [
+        {
+          "name": "hair_short04",
+          "size": [
+            1024,
+            1024
+          ],
+          "format": "PNG"
+        }
+      ],
+      "clips": [],
+      "first_mesh_morphs": 92
+    }
+  }
+}
