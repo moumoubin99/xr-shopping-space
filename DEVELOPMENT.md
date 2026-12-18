@@ -16,6 +16,7 @@ npx playwright install chromium
 node check/desktop.cjs
 node check/xrtest.cjs
 node check/filmtest.cjs
+node check/repeat.cjs
 ```
 
 ## 两个独立场景

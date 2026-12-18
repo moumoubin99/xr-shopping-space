@@ -9,7 +9,6 @@ check/*joints.json
 *.keystore
 *.log
 .DS_Store
-/.vibelab/
 /assets/
 /vibelab.yaml
 /local.properties
@@ -17,3 +16,19 @@ check/*joints.json
 **/build/
 *.apk
 *.aab
+.vibelab/
+.local/
+.kotlin/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+output.json
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+google-services.json
+*.hprof

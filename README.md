@@ -1,10 +1,26 @@
 # XR购物空间
 
-【PICO Space Program 参赛作品】把试衣间搬进客厅。挑一件实物扫描的夹克，拿近看针脚，拉开门襟，再转动数字人看看背后的剪裁。
+【PICO Space Program 参赛作品】**从一件夹克，想象未来的购物。**
+
+明天准备去爬山，今晚还在挑夹克。戴上手套能捏住拉头吗？系紧背包的腰带，口袋还伸得进手吗？在家网购时，很多真正想弄清楚的问题，要等到拆开包裹才有答案。
+
+《XR购物空间》是一件关于“未来的购物”的早期实验作品。我们把一间服装店放进客厅，试着让顾客用自己的动作去了解一件商品。你可以把夹克拿近，找找拉头，掀起口袋盖，转动试穿的数字人。打开商家短片，眼前的衣架退场，你来到林间的一处瀑布旁。
+
+这条山路还只是想象的起点。我们希望未来能走进商品真正的使用现场，还能跟着制作者走进工坊，看见一件衣服从裁片变成成衣。当前的原型用扫描服装、局部开合和实拍全景探索这个方向，尚不模拟手套、背包或真实合身度。
 
 [在线体验](https://moumoubin99.github.io/xr-shopping-space/) · [下载离线版](https://github.com/moumoubin99/xr-shopping-space/releases/download/v0.1.0/XR-Shopping-Space-0.1.0.html) · [操作说明](说明.md) · [开发与测试](DEVELOPMENT.md)
 
 ![XR购物空间的六件衣服、试穿数字人与商品操作区，桌面模拟画面](preview/store.jpg)
+
+## PICO 空间应用
+
+[下载 0.1.0 测试 APK](https://github.com/moumoubin99/xr-shopping-space/releases/download/spatial-v0.1.0/XR-Shopping-Space-0.1.0-test.apk) · 开发签名，未在头显实测。
+
+参赛版采用 PICO Android Spatial SDK 6.3.4。主空间窗口展示服装店，可在两种窗口尺寸间切换。点「独立选款窗」打开第二个空间窗口，两窗共用同一件选中商品和购物袋状态。选款窗在全景播放或 WebXR 会话中暂停切换。
+
+- 适用设备需支持 PICO Spatial 运行环境、Android API 35 和 arm64-v8a。应用使用本地打包的数据，浏览商品无需账号或联网。
+- 在线页面和离线 HTML 可在电脑预览相同的购物内容。原生双窗由头显系统提供。演示视频为桌面模拟录制。
+- [Android 构建、操作与验证说明](SPATIAL.md) · [桌面操作视频](https://github.com/moumoubin99/xr-shopping-space/releases/download/v0.1.0/demo.mp4)
 
 ## 第一次体验
 
